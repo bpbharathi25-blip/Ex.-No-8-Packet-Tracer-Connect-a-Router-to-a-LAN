@@ -1,5 +1,5 @@
 # Ex. No: 8   Packet Tracer: Connect a Router to a LAN
-# Date: ___________
+# Date: 26.11.2026
 ________________________________________<br>
 # Objective
 Configure and verify router LAN/WAN interfaces in Cisco Packet Tracer and test end-to-end connectivity.<br>
@@ -15,7 +15,8 @@ ________________________________________<br>
 •	Copper straight-through cables for LAN links; Serial DCE/DTE cable for WAN link <br>
 ________________________________________<br>
 # Network Topology Diagram
-(Insert your Packet Tracer screenshot showing R1—S1—PC1/PC2 and R2—S2—PC3/PC4, plus R1–R2 Serial link S0/0/0.)<br>
+<img width="1918" height="1131" alt="image" src="https://github.com/user-attachments/assets/3f7f4b08-5c41-4ffd-ab1e-a5091d2eeaf5" />
+
 ________________________________________<br>
 Addressing Table (from activity)<br>
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
@@ -112,9 +113,29 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on R1 and R2 (after configuration)<br>
+<img width="918" height="232" alt="image" src="https://github.com/user-attachments/assets/80277078-6421-4c83-8fb7-c51765388129" />
+<img width="737" height="171" alt="image" src="https://github.com/user-attachments/assets/89825ec5-9b0f-47cb-9fb0-a0a32bbad7c3" />
+
+
 •	show ip route on R1 and R2<br>
+<img width="911" height="425" alt="image" src="https://github.com/user-attachments/assets/9d5d0f8a-a5a3-4a59-a36c-838a912b2fba" />
+
+<img width="925" height="397" alt="image" src="https://github.com/user-attachments/assets/e570dc06-9495-4897-84af-b50106d775c6" />
+
 •	Successful ping PC1 → PC4; R2 → PC2<br>
+
+<img width="936" height="951" alt="image" src="https://github.com/user-attachments/assets/a57dbbca-5111-4071-872e-3acbae621932" />
+
+
+<img width="930" height="182" alt="image" src="https://github.com/user-attachments/assets/b0a6b0b5-a309-49e8-b2b0-cdd3c83fa612" />
+
 •	Interface up messages after no shutdown on each link <br>
+Output – R1 Configuration.
+<img width="672" height="280" alt="image" src="https://github.com/user-attachments/assets/419c7b55-ccf5-4b54-ba82-ab0d034be7b1" />
+Output – R2 Configuration.
+<img width="633" height="243" alt="image" src="https://github.com/user-attachments/assets/7b93d012-6561-493a-ad95-8b40d1b738b9" />
+
+
 ________________________________________<br>
 # Result
 R1 and R2 were configured with correct IPv4 addresses and interface descriptions, links were brought up, routing tables showed connected networks, and end-to-end connectivity between PCs across the WAN link was verified using pings. The configurations were saved to NVRAM for persistence.<br>
